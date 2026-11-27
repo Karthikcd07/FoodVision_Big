@@ -1,6 +1,7 @@
 import os
 import sys
 import torch
+import spaces
 import gradio as gr
 from timeit import default_timer as timer
 from typing import Tuple, Dict
@@ -26,6 +27,7 @@ effnetb2.load_state_dict(
 )
 
 # Predict function
+@spaces.GPU
 def predict(img) -> Tuple[Dict, float]:
     # Start the timer
     start_time = timer()
