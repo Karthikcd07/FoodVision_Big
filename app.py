@@ -55,7 +55,7 @@ description = "An EfficientNetB2 feature extractor computer vision model to clas
 article = "Created at [09. PyTorch Model Deployment](https://www.learnpytorch.io/09_pytorch_model_deployment/)."
 
 # Create examples list from "demos/foodvision_big/examples" directory
-example_list = [["demos/foodvision_big/examples/" + example] for example in os.listdir("demos/foodvision_big/examples")]
+example_list = [["examples/" + example] for example in os.listdir("examples")]
 
 # Create Gradio interface 
 demo = gr.Interface(
