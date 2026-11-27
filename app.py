@@ -20,7 +20,7 @@ effnetb2, effnetb2_transforms = create_effnetb2_model(num_classes=101)
 # Load saved weights from correct path
 effnetb2.load_state_dict(
     torch.load(
-        "models/effnetb2_feature_extractor_food101_20_percent.pth",
+        f="effnetb2_feature_extractor_food101_20_percent.pth",
         map_location=torch.device("cpu")
     )
 )
