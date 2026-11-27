@@ -10,7 +10,7 @@ sys.path.insert(0, "demos/foodvision_big/")
 from model import create_effnetb2_model
 
 # Setup class names using the correct path
-class_names_path = "demos/foodvision_big/class_names.txt"
+class_names_path = "class_names.txt"
 with open(class_names_path, "r") as f:
     class_names = [food_name.strip() for food_name in f.readlines()]
 
